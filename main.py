@@ -1,0 +1,1 @@
+print("Salut, lume! Proiectul meu Python merge!")
