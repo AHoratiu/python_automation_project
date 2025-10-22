@@ -1,0 +1,32 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+.Python
+.env
+.venv
+env/
+venv/
+ENV/
+.DS_Store
+
+# --- VS Code ---
+.vscode/
+.history/
+
+# --- Logs ---
+*.log
+*.txt
+reports/
+screenshots/
+
+# --- pytest cache ---
+.pytest_cache/
+.coverage
+htmlcov/
